@@ -18,6 +18,7 @@ import ProjectDetailPage from './pages/ProjectDetailPage';
 import CareersPage from './pages/CareersPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import DynamicPage from './pages/DynamicPage';
 
 // Admin Module Components & Pages
@@ -107,6 +108,7 @@ function AppContent() {
           <Route path="/careers" element={<CareersPage onOpenConsultation={handleOpenConsultation} />} />
           <Route path="/about" element={<AboutPage onOpenConsultation={handleOpenConsultation} />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="/:slug" element={<DynamicPage onOpenConsultation={handleOpenConsultation} />} />
 
           {/* Standalone Visual On-Screen Page Builder (Full-screen) */}
