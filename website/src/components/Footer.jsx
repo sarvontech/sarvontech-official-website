@@ -75,6 +75,7 @@ export default function Footer({ onOpenConsultation }) {
               <li><Link to="/careers" className="hover:text-[var(--color-brand)] transition-colors">Careers & Hiring</Link></li>
               <li><Link to="/about" className="hover:text-[var(--color-brand)] transition-colors">About Sarvon Tech</Link></li>
               <li><Link to="/contact" className="hover:text-[var(--color-brand)] transition-colors">Contact & Let's Talk</Link></li>
+              <li><Link to="/privacy-policy" className="hover:text-[var(--color-brand)] transition-colors">Privacy Policy</Link></li>
             </ul>
           </div>
 
@@ -89,6 +90,7 @@ export default function Footer({ onOpenConsultation }) {
             <Link to="/careers" className="hover:text-[var(--color-brand)] transition-colors">Careers</Link>
             <Link to="/about" className="hover:text-[var(--color-brand)] transition-colors">Philosophy</Link>
             <Link to="/contact" className="hover:text-[var(--color-brand)] transition-colors">Contact</Link>
+            <Link to="/privacy-policy" className="hover:text-[var(--color-brand)] transition-colors">Privacy Policy</Link>
           </div>
         </div>
 
